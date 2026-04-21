@@ -1,0 +1,26 @@
+[
+    {
+        "ip": "192.168.29.1",
+        "mac": "A8:88:1F:44:BC:BF",
+        "hostname": "reliance.reliance",
+        "status": "up"
+    },
+    {
+        "ip": "192.168.29.105",
+        "mac": "N/A",
+        "hostname": "",
+        "status": "up"
+    },
+    {
+        "ip": "192.168.29.48",
+        "mac": "EE:43:45:AD:11:DA",
+        "hostname": "",
+        "status": "up"
+    },
+    {
+        "ip": "192.168.29.66",
+        "mac": "8E:59:EA:68:42:5A",
+        "hostname": "",
+        "status": "up"
+    }
+]

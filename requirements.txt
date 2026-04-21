@@ -1,0 +1,7 @@
+networkx==3.2.1           # Graph simulation and analysis
+matplotlib==3.8.4         # Network visualization and animation
+pandas==2.2.2             # Dataset manipulation
+scikit-learn==1.4.2       # ML model (Random Forest)
+joblib==1.4.2             # Saving/loading ML models
+python-nmap==0.7.1        # Python wrapper for Nmap
+psutil==5.9.8             # Auto-detecting local subnet for scanning

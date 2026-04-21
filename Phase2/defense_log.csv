@@ -1,0 +1,4 @@
+ip,risk_score,num_neighbors,num_infected_neighbors,num_safe_neighbors,predicted_status,predicted_label,defense_action
+10.79.172.123,0.5,2,1,1,0,at_risk,quarantined
+10.79.172.150,1.0,2,0,2,1,infected,quarantined
+10.79.172.216,0.5,2,1,1,0,at_risk,quarantined
